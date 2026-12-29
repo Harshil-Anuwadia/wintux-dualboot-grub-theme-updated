@@ -60,8 +60,6 @@ If you find this project useful, consider [sponsoring me on GitHub](https://gith
 <a href="https://github.com/bijellj"><img src="https://github.com/bijellj.png?size=50" width="50px" alt="bijellj" /></a>
 <a href="https://github.com/jonasvo20-ux"><img src="https://github.com/jonasvo20-ux.png?size=50" width="50px" alt="jonasvo20-ux" /></a>
 
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/Harshil-Anuwadia?style=for-the-badge&logo=linux&logoColor=white&label=Current%20Sponsors&color=pink)](https://github.com/sponsors/Harshil-Anuwadia)
-
 ***
 ## Credits
 **Original theme design:** [@AlexanderKh](https://github.com/AlexanderKh/wintux-dualboot-fullscreen-grub-theme)  
