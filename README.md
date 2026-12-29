@@ -58,6 +58,7 @@ Maintenance of this project is made possible by all the contributors and sponsor
 If you find this project useful, consider [sponsoring me on GitHub](https://github.com/sponsors/Harshil-Anuwadia) — it helps keep this and other projects alive. Every contribution, big or small, is deeply appreciated.
 
 <a href="https://github.com/bijellj"><img src="https://github.com/bijellj.png?size=50" width="50px" alt="bijellj" /></a>
+<a href="https://github.com/jonasvo20-ux"><img src="https://github.com/jonasvo20-ux.png?size=50" width="50px" alt="jonasvo20-ux" /></a>
 
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/Harshil-Anuwadia?style=for-the-badge&logo=linux&logoColor=white&label=Current%20Sponsors&color=pink)](https://github.com/sponsors/Harshil-Anuwadia)
 
